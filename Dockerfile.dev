@@ -7,8 +7,8 @@ RUN mkdir -p /home/node/app
 WORKDIR /home/node/app
 
 # 'node' user owns this directory and all underlying directories
-COPY --chown=node:node ./package.json ./
-RUN npm install
+COPY --chown=node:node package.json package-lock.json ./
+RUN npm ci
 
 COPY --chown=node:node ./ ./
 

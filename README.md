@@ -2,6 +2,16 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Run with Docker
+
+Use `docker compose up --build web` for local development at
+[localhost:3000](http://localhost:3000). Run the test service once with
+`docker compose run --build --rm tests`.
+
+Build the production image with `docker build -t docker-react-app .`.
+To preview it, run `docker run --rm -p 8080:80 docker-react-app` and open
+[localhost:8080](http://localhost:8080).
+
 ## Available Scripts
 
 In the project directory, you can run:
