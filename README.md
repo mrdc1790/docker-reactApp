@@ -1,6 +1,8 @@
-# Getting Started with Create React App
+# React App with Docker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Docker learning project that packages a React starter app for development, testing, and production. Compose defines the development and test services, and a multi-stage Dockerfile builds static assets that Nginx serves in the production container. [Compose configuration](docker-compose.yml) · [Production image](Dockerfile)
+
+The React starter was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Run with Docker
 
